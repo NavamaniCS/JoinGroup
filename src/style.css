@@ -1,0 +1,451 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f6f7fb;
+  color: #333;
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* ---------- Search ---------- */
+
+.search {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 16px;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+/* ---------- Filter Buttons ---------- */
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.filters button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  background: white;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.filters button:hover {
+  background: #eee;
+}
+
+.filters .active {
+  background: #22c55e;
+  color: white;
+  border-color: #22c55e;
+}
+
+/* ---------- Dropdowns ---------- */
+
+.dropdowns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.dropdowns select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* ---------- Cards Grid ---------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ---------- Card ---------- */
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+}
+
+.card-header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ---------- Badges ---------- */
+
+.badge {
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.badge.whatsapp {
+  background: #25d366;
+}
+
+.badge.telegram {
+  background: #229ed9;
+}
+
+/* ---------- Text ---------- */
+
+.card h3 {
+  margin: 10px 0 6px;
+  font-size: 18px;
+}
+
+.meta {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 12px;
+}
+
+/* ---------- Join Button ---------- */
+
+.join-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #22c55e;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.join-btn:hover {
+  background: #16a34a;
+}
+.badge i {
+  margin-right: 6px;
+}
+
+.join-btn i {
+  margin-right: 6px;
+}
+.active-filters {
+  background: #eef2ff;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #333;
+}
+.search-wrapper {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.search-btn {
+  padding: 12px 20px;
+  border: none;
+  background: #38bdf8;
+  color: white;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.search-btn:hover {
+  background: #0ea5e9;
+}
+.top-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.telegram-btn {
+  background: #229ed9;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+.add-btn {
+  background: #22c55e;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+/* ---------- Floating Buttons ---------- */
+
+.float-btn {
+  position: fixed;
+  bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 30px;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+  z-index: 999;
+  transition: transform 0.2s;
+}
+
+.float-btn:hover {
+  transform: scale(1.05);
+}
+
+/* WhatsApp - Left */
+.whatsapp-float {
+  left: 20px;
+  background: #25d366;
+}
+
+/* Telegram - Right */
+.telegram-float {
+  right: 20px;
+  background: #229ed9;
+}
+
+.float-btn i {
+  font-size: 20px;
+}
+/* ---------- Add Group Page ---------- */
+
+.add-page {
+  min-height: 100vh;
+  background: #f0fdf4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.add-card {
+  background: white;
+  max-width: 600px;
+  width: 100%;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.add-card h2 {
+  text-align: center;
+  color: #25d366;
+  margin-bottom: 20px;
+}
+
+.add-card h2 i {
+  margin-right: 8px;
+}
+
+.form-group {
+  margin-bottom: 14px;
+}
+
+.form-group label {
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.form-group textarea {
+  height: 100px;
+  resize: vertical;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #25d366;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background: #1ebe5d;
+}
+/* ---------- Three Dot Menu ---------- */
+
+.three-dot-menu {
+  position: relative;
+}
+
+.dot-btn {
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+  color: #333;
+}
+
+.menu-dropdown {
+  position: absolute;
+  right: 0;
+  top: 40px;
+  background: white;
+  min-width: 160px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.menu-dropdown a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.menu-dropdown a:hover {
+  background: #f1f5f9;
+}
+.menu-dropdown {
+  z-index: 9999;   /* VERY IMPORTANT */
+}
+.header {
+  position: relative;
+  z-index: 100;
+}
+/* ---------- Navbar ---------- */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 22px;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-search {
+  width: 60%;
+  max-width: 320px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+/* ---------- Three Dot Menu ---------- */
+
+.dot-wrapper {
+  position: relative;
+}
+
+.dot-btn {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.dot-menu {
+  position: absolute;
+  right: 0;
+  top: 36px;
+  background: white;
+  color: #333;
+  min-width: 160px;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.dot-menu a {
+  display: block;
+  padding: 12px 16px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+
+.dot-menu a:hover {
+  background: #f1f5f9;
+}
+
+/* ---------- Mobile Friendly ---------- */
+
+@media (max-width: 768px) {
+  .nav-search {
+    display: none;
+  }
+}
